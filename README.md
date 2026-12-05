@@ -29,6 +29,32 @@
 <!-- REPO-LIST:START -->
 <div align="center">
 
+### 📦 [247-hvac-long-island](https://github.com/w-obayed/247-hvac-long-island)
+
+247 HVAC of Long Island - Next.js Website
+
+<p>
+  <img src="https://img.shields.io/badge/Language-TypeScript-blue?style=flat-square" alt="Language">
+  <img src="https://img.shields.io/github/stars/w-obayed/247-hvac-long-island?style=flat-square" alt="Stars">
+  <img src="https://img.shields.io/github/forks/w-obayed/247-hvac-long-island?style=flat-square" alt="Forks">
+  <img src="https://img.shields.io/github/last-commit/w-obayed/247-hvac-long-island?style=flat-square" alt="Last Commit">
+</p>
+
+---
+
+### 📦 [elamoving](https://github.com/w-obayed/elamoving)
+
+No description provided
+
+<p>
+  <img src="https://img.shields.io/badge/Language-TypeScript-blue?style=flat-square" alt="Language">
+  <img src="https://img.shields.io/github/stars/w-obayed/elamoving?style=flat-square" alt="Stars">
+  <img src="https://img.shields.io/github/forks/w-obayed/elamoving?style=flat-square" alt="Forks">
+  <img src="https://img.shields.io/github/last-commit/w-obayed/elamoving?style=flat-square" alt="Last Commit">
+</p>
+
+---
+
 ### 📦 [obayed](https://github.com/w-obayed/obayed)
 
 No description provided
@@ -263,35 +289,9 @@ No description provided
 
 ---
 
-### 📦 [popup](https://github.com/w-obayed/popup)
-
-No description provided
-
-<p>
-  <img src="https://img.shields.io/badge/Language-CSS-blue?style=flat-square" alt="Language">
-  <img src="https://img.shields.io/github/stars/w-obayed/popup?style=flat-square" alt="Stars">
-  <img src="https://img.shields.io/github/forks/w-obayed/popup?style=flat-square" alt="Forks">
-  <img src="https://img.shields.io/github/last-commit/w-obayed/popup?style=flat-square" alt="Last Commit">
-</p>
-
----
-
-### 📦 [express_ejs_backend_student](https://github.com/w-obayed/express_ejs_backend_student)
-
-No description provided
-
-<p>
-  <img src="https://img.shields.io/badge/Language-JavaScript-blue?style=flat-square" alt="Language">
-  <img src="https://img.shields.io/github/stars/w-obayed/express_ejs_backend_student?style=flat-square" alt="Stars">
-  <img src="https://img.shields.io/github/forks/w-obayed/express_ejs_backend_student?style=flat-square" alt="Forks">
-  <img src="https://img.shields.io/github/last-commit/w-obayed/express_ejs_backend_student?style=flat-square" alt="Last Commit">
-</p>
-
----
-
 </div>
 
-*Last updated: Fri, 04 Dec 2026 13:01:26 GMT*
+*Last updated: Sat, 05 Dec 2026 06:09:11 GMT*
 <!-- REPO-LIST:END -->
 
 ---
