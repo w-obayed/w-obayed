@@ -29,6 +29,19 @@
 <!-- REPO-LIST:START -->
 <div align="center">
 
+### 📦 [hulu](https://github.com/w-obayed/hulu)
+
+hulu website
+
+<p>
+  <img src="https://img.shields.io/badge/Language-CSS-blue?style=flat-square" alt="Language">
+  <img src="https://img.shields.io/github/stars/w-obayed/hulu?style=flat-square" alt="Stars">
+  <img src="https://img.shields.io/github/forks/w-obayed/hulu?style=flat-square" alt="Forks">
+  <img src="https://img.shields.io/github/last-commit/w-obayed/hulu?style=flat-square" alt="Last Commit">
+</p>
+
+---
+
 ### 📦 [247-hvac-long-island](https://github.com/w-obayed/247-hvac-long-island)
 
 247 HVAC of Long Island - Next.js Website
@@ -116,19 +129,6 @@ No description provided
   <img src="https://img.shields.io/github/stars/w-obayed/obayed-email?style=flat-square" alt="Stars">
   <img src="https://img.shields.io/github/forks/w-obayed/obayed-email?style=flat-square" alt="Forks">
   <img src="https://img.shields.io/github/last-commit/w-obayed/obayed-email?style=flat-square" alt="Last Commit">
-</p>
-
----
-
-### 📦 [hulu](https://github.com/w-obayed/hulu)
-
-hulu website
-
-<p>
-  <img src="https://img.shields.io/badge/Language-CSS-blue?style=flat-square" alt="Language">
-  <img src="https://img.shields.io/github/stars/w-obayed/hulu?style=flat-square" alt="Stars">
-  <img src="https://img.shields.io/github/forks/w-obayed/hulu?style=flat-square" alt="Forks">
-  <img src="https://img.shields.io/github/last-commit/w-obayed/hulu?style=flat-square" alt="Last Commit">
 </p>
 
 ---
@@ -291,7 +291,7 @@ No description provided
 
 </div>
 
-*Last updated: Thu, 10 Dec 2026 13:06:53 GMT*
+*Last updated: Fri, 11 Dec 2026 13:47:21 GMT*
 <!-- REPO-LIST:END -->
 
 ---
